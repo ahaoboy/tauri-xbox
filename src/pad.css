@@ -1,0 +1,250 @@
+/* Xbox Gamepad Demo Styles */
+.gamepad-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(145deg, #1a1a2e, #16213e);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  color: #fff;
+}
+
+.gamepad-container h1 {
+  text-align: center;
+  margin-bottom: 24px;
+  font-size: 1.8rem;
+  color: #107c10;
+}
+
+.no-gamepad {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.no-gamepad h2 {
+  color: #888;
+  margin-bottom: 12px;
+}
+
+.no-gamepad p {
+  color: #666;
+}
+
+/* 肩键区域 */
+.shoulder-section {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  padding: 0 40px;
+}
+
+.shoulder-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.trigger {
+  width: 60px;
+  height: 36px;
+  background: #333;
+  border: 2px solid #444;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.1s ease;
+}
+
+.trigger.active {
+  background: #107c10;
+  border-color: #2ecc40;
+  box-shadow: 0 0 12px rgba(46, 204, 64, 0.5);
+}
+
+/* 主体区域 */
+.main-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.stick-area {
+  flex-shrink: 0;
+}
+
+.center-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* 摇杆样式 */
+.joystick-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.joystick-values {
+  display: flex;
+  gap: 12px;
+  font-size: 12px;
+  color: #888;
+  font-family: monospace;
+}
+
+/* 功能键 */
+.function-buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+/* 按钮样式 */
+.xbox-button {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--btn-active, #333);
+  border: 3px solid var(--btn-color, #666);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+  color: #fff;
+  transition: all 0.1s ease;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.xbox-button.active {
+  background: var(--btn-color);
+  box-shadow: 0 0 16px var(--btn-color);
+  transform: scale(0.95);
+}
+
+.xbox-button.special {
+  width: auto;
+  min-width: 50px;
+  height: 32px;
+  border-radius: 16px;
+  font-size: 11px;
+  padding: 0 12px;
+}
+
+
+/* 控制区域 */
+.control-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 320px;
+  gap: 40px;
+}
+
+/* 十字键 */
+.dpad {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.dpad-middle {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.dpad-btn {
+  width: 36px;
+  height: 36px;
+  background: #333;
+  border: 2px solid #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #888;
+  transition: all 0.1s ease;
+}
+
+.dpad-btn.up {
+  border-radius: 8px 8px 0 0;
+}
+
+.dpad-btn.down {
+  border-radius: 0 0 8px 8px;
+}
+
+.dpad-btn.left {
+  border-radius: 8px 0 0 8px;
+}
+
+.dpad-btn.right {
+  border-radius: 0 8px 8px 0;
+}
+
+.dpad-center {
+  width: 36px;
+  height: 36px;
+  background: #2a2a2a;
+}
+
+.dpad-btn.active {
+  background: #107c10;
+  color: #fff;
+  border-color: #2ecc40;
+  box-shadow: 0 0 8px rgba(46, 204, 64, 0.4);
+}
+
+/* ABXY 按钮布局 */
+.abxy-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.abxy-row {
+  display: flex;
+  gap: 4px;
+}
+
+/* 状态区域 */
+.status-section {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid #333;
+}
+
+.button-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+}
+
+.button-status span {
+  padding: 4px 10px;
+  background: #2a2a2a;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #666;
+  transition: all 0.1s ease;
+}
+
+.button-status span.active {
+  background: #107c10;
+  color: #fff;
+  box-shadow: 0 0 8px rgba(46, 204, 64, 0.4);
+}
